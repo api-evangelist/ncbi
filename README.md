@@ -101,20 +101,38 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ncbi Agentic Access](https://apis.io/agentic-access/ncbi/ncbi-agentic-access/)
+- [National Center for Biotechnology Information (NCBI) Agentic Access](https://apis.io/agentic-access/ncbi/ncbi-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (38)
 
 The data models the API reads and writes.
 
-- [v2AssemblyDatasetRequest](https://apis.io/schemas/ncbi/v2AssemblyDatasetRequest/)
-- [v2AssemblyLinksReply](https://apis.io/schemas/ncbi/v2AssemblyLinksReply/)
-- [v2DownloadSummary](https://apis.io/schemas/ncbi/v2DownloadSummary/)
-- [v2GeneDatasetRequest](https://apis.io/schemas/ncbi/v2GeneDatasetRequest/)
-- [v2OrthologRequest](https://apis.io/schemas/ncbi/v2OrthologRequest/)
-- [v2TaxonomyDatasetRequest](https://apis.io/schemas/ncbi/v2TaxonomyDatasetRequest/)
-- [v2TaxonomyNode](https://apis.io/schemas/ncbi/v2TaxonomyNode/)
-- [v2VirusDatasetRequest](https://apis.io/schemas/ncbi/v2VirusDatasetRequest/)
+- [ESearchResult](https://apis.io/schemas/ncbi/ncbi-esearch-result/)
+- [ESummaryResult](https://apis.io/schemas/ncbi/ncbi-esummary-result/)
+- [v2AssemblyDatasetReportsRequest](https://apis.io/schemas/ncbi/ncbi-v2-assembly-dataset-reports-request/)
+- [v2AssemblyDatasetRequest](https://apis.io/schemas/ncbi/ncbi-v2-assembly-dataset-request/)
+- [v2AssemblySequenceReportsRequest](https://apis.io/schemas/ncbi/ncbi-v2-assembly-sequence-reports-request/)
+- [v2DownloadSummary](https://apis.io/schemas/ncbi/ncbi-v2-download-summary/)
+- [v2GeneChromosomeSummaryReply](https://apis.io/schemas/ncbi/ncbi-v2-gene-chromosome-summary-reply/)
+- [v2GeneDatasetReportsRequest](https://apis.io/schemas/ncbi/ncbi-v2-gene-dataset-reports-request/)
+- [v2GeneDatasetRequest](https://apis.io/schemas/ncbi/ncbi-v2-gene-dataset-request/)
+- [v2GenomeAnnotationRequest](https://apis.io/schemas/ncbi/ncbi-v2-genome-annotation-request/)
+- [v2OrganelleDownloadRequest](https://apis.io/schemas/ncbi/ncbi-v2-organelle-download-request/)
+- [v2OrganelleMetadataRequest](https://apis.io/schemas/ncbi/ncbi-v2-organelle-metadata-request/)
+- [v2OrganismQueryRequest](https://apis.io/schemas/ncbi/ncbi-v2-organism-query-request/)
+- [v2OrthologRequest](https://apis.io/schemas/ncbi/ncbi-v2-ortholog-request/)
+- [v2ProkaryoteGeneRequest](https://apis.io/schemas/ncbi/ncbi-v2-prokaryote-gene-request/)
+- [v2Sars2ProteinDatasetRequest](https://apis.io/schemas/ncbi/ncbi-v2-sars2-protein-dataset-request/)
+- [v2TaxonomyFilteredSubtreeRequest](https://apis.io/schemas/ncbi/ncbi-v2-taxonomy-filtered-subtree-request/)
+- [v2TaxonomyMetadataRequest](https://apis.io/schemas/ncbi/ncbi-v2-taxonomy-metadata-request/)
+- [v2TaxonomyRelatedIdRequest](https://apis.io/schemas/ncbi/ncbi-v2-taxonomy-related-id-request/)
+- [v2VersionReply](https://apis.io/schemas/ncbi/ncbi-v2-version-reply/)
+- [v2VirusAnnotationReportRequest](https://apis.io/schemas/ncbi/ncbi-v2-virus-annotation-report-request/)
+- [v2VirusDataReportRequest](https://apis.io/schemas/ncbi/ncbi-v2-virus-data-report-request/)
+- [v2VirusDatasetRequest](https://apis.io/schemas/ncbi/ncbi-v2-virus-dataset-request/)
+- [v2reportsAssemblyDataReportPage](https://apis.io/schemas/ncbi/ncbi-v2reports-assembly-data-report-page/)
+- [v2reportsBioSampleDataReportPage](https://apis.io/schemas/ncbi/ncbi-v2reports-bio-sample-data-report-page/)
+- …and 13 more published on APIs.io
 
 #### JSON-LD (2)
 
@@ -146,18 +164,25 @@ Postman and Open Collection request collections.
 - [NCBI Datasets BioSample Version API](https://apis.io/collections/ncbi/open-ncbi-version-api/)
 - [NCBI Datasets BioSample Virus API](https://apis.io/collections/ncbi/open-ncbi-virus-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [National Center for Biotechnology Information (NCBI) Version Api Certification Overlay](https://apis.io/overlays/ncbi/ncbi-version-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [National Center for Biotechnology Information (NCBI) — jsonschema rules](https://apis.io/rules/ncbi/ncbi-jsonschema-spectral-rules/)
+- [National Center for Biotechnology Information (NCBI) API Rules](https://apis.io/rules/ncbi/ncbi-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ncbi Authentication](https://apis.io/security/ncbi/ncbi-authentication/)
-- [Ncbi Domain Security](https://apis.io/security/ncbi/ncbi-domain-security/)
+- [National Center for Biotechnology Information (NCBI) Authentication](https://apis.io/security/ncbi/ncbi-authentication/)
+- [National Center for Biotechnology Information (NCBI) Domain Security](https://apis.io/security/ncbi/ncbi-domain-security/)
 
 #### Plans and pricing (7)
 
@@ -197,21 +222,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://support.nlm.nih.gov/support/create-case/)
 - [Blog](https://ncbiinsights.ncbi.nlm.nih.gov/)
 - [Terms of service](https://www.ncbi.nlm.nih.gov/home/about/policies/)
+- [Privacy policy](https://www.nih.gov/privacy-policy)
+- [GitHub](https://github.com/ncbi)
 
 ## API Evangelist rating
 
-**Kin Score 35.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 52.3 |
+| Discoverability | 66.1 |
+| Contract quality | 57.0 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 15.8 |
+| Access clarity | 23.4 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -234,8 +261,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.4** — Health
+**Regulatory alignment 11.7** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ncbi/](https://apis.io/providers/ncbi/).
 
