@@ -219,6 +219,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.ncbi.nlm.nih.gov/)
+- [API reference](https://www.ncbi.nlm.nih.gov/home/develop/api/)
 - [Support](https://support.nlm.nih.gov/support/create-case/)
 - [Blog](https://ncbiinsights.ncbi.nlm.nih.gov/)
 - [Terms of service](https://www.ncbi.nlm.nih.gov/home/about/policies/)
